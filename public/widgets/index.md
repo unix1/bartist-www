@@ -1,5 +1,5 @@
 ---
-title: Widgets and colors, version 1.4
+title: Widgets & colors, version 1.4
 date: 2026-12-14
 ---
 
